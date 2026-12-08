@@ -1,0 +1,5 @@
+interface:
+  display_name: "UI Design & Development"
+  short_description: "Build polished, reusable, accessible UI"
+  brand_color: "#263B30"
+  default_prompt: "Use $ui-design-development to design and implement this UI while preserving the project's existing architecture and brand system."
