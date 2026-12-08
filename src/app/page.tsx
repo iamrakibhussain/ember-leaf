@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import { useState } from "react";
 import { AnnouncementBar } from "@/src/components/AnnouncementBar";
 import { BrandMark } from "@/src/components/BrandMark";
@@ -11,6 +12,8 @@ const products = [
     type: "Single origin coffee",
     price: "$24",
     tone: "clay",
+    image: "/images/shop-images/Premium Colombia Specialty Coffee Trio.png",
+    origin: "Colombia · Supremo",
     note: "Cocoa Â· Cherry Â· Molasses",
   },
   {
@@ -18,6 +21,8 @@ const products = [
     type: "Loose leaf tea",
     price: "$22",
     tone: "moss",
+    image: "/images/shop-images/Premium Botanical Tea Collection.png",
+    origin: "Hand-picked botanicals",
     note: "Jasmine Â· Pear Â· Soft spice",
   },
   {
@@ -25,6 +30,8 @@ const products = [
     type: "Discovery set",
     price: "$38",
     tone: "sand",
+    image: "/images/shop-images/Premium Coffee and Tea Gift Set.png",
+    origin: "Coffee · tea · tasting notes",
     note: "Three considered cups",
   },
 ];
@@ -159,7 +166,7 @@ export default function Home() {
           </a>
         </div>
       </section>
-      <section className="section" id="products">
+      <section className="section shop-section" id="products">
         <div className="section-heading">
           <div>
             <p className="eyebrow">The good stuff</p>
@@ -171,6 +178,10 @@ export default function Home() {
             View all <span>â†—</span>
           </a>
         </div>
+        <div className="shop-section-intro">
+          <span>THE EMBER &amp; LEAF EDIT</span>
+          <p>Small-batch favourites, selected for the way they make a moment feel.</p>
+        </div>
         <div className="product-grid">
           {filteredProducts.map((p, i) => (
             <article className="product-card" key={p.name}>
@@ -179,18 +190,12 @@ export default function Home() {
                 onClick={() => setCartCount(cartCount + 1)}
                 aria-label={`Add ${p.name} to bag`}
               >
+                <Image className="product-photo" src={p.image} alt="" fill sizes="(max-width: 800px) 100vw, 33vw" />
+                <span className="product-image-shade" />
                 <span className="product-number">0{i + 1}</span>
-                <div className="product-pack">
-                  <small>
-                    EMBER
-                    <br />
-                    <i>&amp;</i> LEAF
-                  </small>
-                  <strong>
-                    {i === 0 ? "E / L" : i === 1 ? "E L" : "E + L"}
-                  </strong>
-                </div>
-                <span className="plus">+</span>
+                <span className="product-origin">{p.origin}</span>
+                <span className="plus" aria-hidden="true">+</span>
+                <span className="product-image-cta">Add to bag</span>
               </button>
               <p className="product-type">{p.type}</p>
               <h3>{p.name}</h3>
