@@ -7,6 +7,7 @@ import { BrandMarquee } from "@/src/components/BrandMarquee";
 import { HeroSection } from "@/src/components/HeroSection";
 import { ShopCategorySection } from "@/src/components/ShopCategorySection";
 import { SiteHeader } from "@/src/components/SiteHeader";
+import { ValuePropositionSection } from "@/src/components/ValuePropositionSection";
 
 const products = [
   {
@@ -94,6 +95,7 @@ export default function Home() {
         <span>ETHICALLY SOURCED</span>
       </section>*/}
       <ShopCategorySection />
+      <ValuePropositionSection />
       {/*
       <section className="section" id="shop">
         <div className="section-heading">
