@@ -34,7 +34,7 @@ const categories: ShopCategory[] = [
   },
   {
     number: "03",
-    name: "Gifts & sets",
+    name: "Gifts & discovery",
     description: "Considered collections made to mark a moment beautifully.",
     meta: "Curated for giving",
     marker: "GIFT",
@@ -70,7 +70,7 @@ function CategoryCard({ category }: { category: ShopCategory }) {
         <div>
           <h3>{category.name}</h3>
           <p>{category.description}</p>
-          <span className="shop-category-cta">Explore ritual <i aria-hidden="true">↗</i></span>
+          <span className="shop-category-cta">Explore collection <i aria-hidden="true">↗</i></span>
         </div>
         <span className="shop-category-arrow" aria-hidden="true">↗</span>
       </div>
@@ -83,13 +83,17 @@ export function ShopCategorySection() {
     <section className="section shop-category-section" id="shop">
       <div className="section-heading shop-category-heading">
         <div>
-          <p className="eyebrow">Find your ritual</p>
+          <p className="eyebrow">The collections</p>
           <h2>
-            Made to be <em>noticed.</em>
+            Shop by <em>collection.</em>
           </h2>
+          <p className="shop-category-lead">
+            Three considered ways to make the everyday feel a little more
+            beautiful.
+          </p>
         </div>
         <a className="text-link" href="#products">
-          Shop everything <span>→</span>
+          View all collections <span>→</span>
         </a>
       </div>
       <div className="shop-category-grid">

@@ -4,6 +4,7 @@ import { useState } from "react";
 import { AnnouncementBar } from "@/src/components/AnnouncementBar";
 import { BrandMark } from "@/src/components/BrandMark";
 import { BrandMarquee } from "@/src/components/BrandMarquee";
+import { BrandStorySection } from "@/src/components/BrandStorySection";
 import { HeroSection } from "@/src/components/HeroSection";
 import { ShopCategorySection } from "@/src/components/ShopCategorySection";
 import { SiteHeader } from "@/src/components/SiteHeader";
@@ -142,7 +143,7 @@ export default function Home() {
           </a>
         </div>
       </section>*/}
-      <section className="feature section" id="story">
+      <BrandStorySection />{/*
         <div className="feature-visual">
           <div className="feature-circle">
             <span>âœ¦</span>
@@ -171,7 +172,7 @@ export default function Home() {
             Read our story <span>â†—</span>
           </a>
         </div>
-      </section>
+      </section>*/}
       <section className="section shop-section" id="products">
         <div className="section-heading">
           <div>
