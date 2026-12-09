@@ -2,7 +2,9 @@
 import { useState } from "react";
 import { AnnouncementBar } from "@/src/components/AnnouncementBar";
 import { BrandMark } from "@/src/components/BrandMark";
+import { BrandMarquee } from "@/src/components/BrandMarquee";
 import { HeroSection } from "@/src/components/HeroSection";
+import { ShopCategorySection } from "@/src/components/ShopCategorySection";
 import { SiteHeader } from "@/src/components/SiteHeader";
 
 const products = [
@@ -75,7 +77,7 @@ export default function Home() {
           </div>
         </div>
       </section>*/}
-      <section className="marquee">
+      <BrandMarquee />{/*
         <span>ETHICALLY SOURCED</span>
         <b>âœ³</b>
         <span>SMALL BATCH</span>
@@ -83,7 +85,9 @@ export default function Home() {
         <span>MADE FOR RITUAL</span>
         <b>âœ³</b>
         <span>ETHICALLY SOURCED</span>
-      </section>
+      </section>*/}
+      <ShopCategorySection />
+      {/*
       <section className="section" id="shop">
         <div className="section-heading">
           <div>
@@ -128,7 +132,7 @@ export default function Home() {
             </div>
           </a>
         </div>
-      </section>
+      </section>*/}
       <section className="feature section" id="story">
         <div className="feature-visual">
           <div className="feature-circle">
