@@ -1,0 +1,5 @@
+interface:
+  display_name: "Code Testing & Bug Fixing"
+  short_description: "Test code and fix confirmed bugs safely"
+  brand_color: "#263B30"
+  default_prompt: "Use $code-testing-bug-fixing to test the specified project code, diagnose confirmed failures, apply minimal fixes, and verify regressions."
