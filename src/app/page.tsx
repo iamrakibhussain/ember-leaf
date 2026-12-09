@@ -2,10 +2,11 @@
 import Image from "next/image";
 import { useState } from "react";
 import { AnnouncementBar } from "@/src/components/AnnouncementBar";
-import { BrandMark } from "@/src/components/BrandMark";
 import { BrandMarquee } from "@/src/components/BrandMarquee";
 import { BrandStorySection } from "@/src/components/BrandStorySection";
+import { Footer } from "@/src/components/Footer";
 import { HeroSection } from "@/src/components/HeroSection";
+import { JournalSection } from "@/src/components/JournalSection";
 import { ShopCategorySection } from "@/src/components/ShopCategorySection";
 import { SiteHeader } from "@/src/components/SiteHeader";
 import { ValuePropositionSection } from "@/src/components/ValuePropositionSection";
@@ -222,7 +223,7 @@ export default function Home() {
           )}
         </div>
       </section>
-      <section className="journal" id="journal">
+      <JournalSection />{/*
         <div>
           <p className="eyebrow">From the journal</p>
           <h2>
@@ -235,7 +236,9 @@ export default function Home() {
           <p>How to build a morning ritual that actually lasts</p>
           <a href="#story">Read more â†—</a>
         </div>
-      </section>
+      </section>*/}
+      <Footer />
+      {/* Legacy footer markup retained for reference.
       <footer>
         <a className="brand" href="#top">
           <BrandMark />
@@ -255,7 +258,7 @@ export default function Home() {
           <a href="#top">Instagram</a>
         </div>
         <small>Â© 2026 Ember &amp; Leaf</small>
-      </footer>
+      </footer> */}
     </main>
   );
 }

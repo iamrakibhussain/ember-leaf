@@ -1,0 +1,5 @@
+interface:
+  display_name: "Code Quality Improvement"
+  short_description: "Safely improve existing code quality"
+  brand_color: "#263B30"
+  default_prompt: "Use $code-quality-improvement to inspect the specified project code and apply focused, behavior-preserving refactors."
