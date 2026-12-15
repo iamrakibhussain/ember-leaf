@@ -1,0 +1,7 @@
+interface:
+  display_name: "UI Design Dev"
+  short_description: "Build branded luxury animated UI without duplication"
+  default_prompt: "Use $ui-design-dev to inspect the existing app and build a premium, branded, maintainable UI."
+
+policy:
+  allow_implicit_invocation: true
