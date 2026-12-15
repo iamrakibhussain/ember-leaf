@@ -11,6 +11,7 @@ export type AnnouncementBarProps = {
 };
 
 const DEFAULT_STORAGE_KEY = "ember-leaf-announcement-dismissed";
+const ANNOUNCEMENT_EVENT = "ember-leaf-announcement";
 const noopSubscribe = () => () => {};
 const inMemoryDismissals = new Set<string>();
 
@@ -33,10 +34,10 @@ export function AnnouncementBar({
   const dismissed = useSyncExternalStore(
     dismissible
       ? (onStoreChange) => {
-          window.addEventListener("ember-leaf-announcement", onStoreChange);
+          window.addEventListener(ANNOUNCEMENT_EVENT, onStoreChange);
           return () =>
             window.removeEventListener(
-              "ember-leaf-announcement",
+              ANNOUNCEMENT_EVENT,
               onStoreChange,
             );
         }
@@ -52,7 +53,7 @@ export function AnnouncementBar({
     } catch {
       // The visual dismissal still works when session storage is unavailable.
     }
-    window.dispatchEvent(new Event("ember-leaf-announcement"));
+    window.dispatchEvent(new Event(ANNOUNCEMENT_EVENT));
   };
 
   if (dismissed) return null;
@@ -64,11 +65,11 @@ export function AnnouncementBar({
       role="status"
     >
       <div className="announcement-inner">
-        <span className="announcement-kicker">A little extra</span>
+        <span className="announcement-kicker">Ember &amp; Leaf note</span>
         <span className="announcement-message">{message}</span>
         {href && (
           <a className="announcement-link" href={href}>
-            {actionLabel} <span aria-hidden="true">↗</span>
+            {actionLabel} <span aria-hidden="true">&rarr;</span>
           </a>
         )}
         {dismissible && (
@@ -78,7 +79,7 @@ export function AnnouncementBar({
             onClick={handleDismiss}
             aria-label="Dismiss announcement"
           >
-            <span aria-hidden="true">×</span>
+            <span aria-hidden="true">&times;</span>
           </button>
         )}
       </div>
